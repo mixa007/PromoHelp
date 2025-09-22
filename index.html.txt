@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperPromo - лучшие промокоды каждый день!</title>
+    <style>
+        /* Стили для всего сайта */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Шапка сайта */
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .slogan {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Навигация */
+        nav {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 1rem 0;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 1.5rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #6a11cb;
+        }
+
+        /* Основной контент */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .search-box {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .search-box input {
+            padding: 0.8rem 1rem;
+            width: 70%;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .search-box button {
+            padding: 0.8rem 1.5rem;
+            background: #6a11cb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-left: 0.5rem;
+            transition: background 0.3s;
+        }
+
+        .search-box button:hover {
+            background: #2575fc;
+        }
+
+        /* Секция с промокодами */
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .promo-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .promo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .promo-header {
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .promo-body {
+            padding: 1.5rem;
+        }
+
+        .promo-code {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #6a11cb;
+            text-align: center;
+            margin: 1rem 0;
+            letter-spacing: 2px;
+        }
+
+        .copy-btn {
+            display: block;
+            width: 100%;
+            padding: 0.8rem;
+            background: #6a11cb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .copy-btn:hover {
+            background: #2575fc;
+        }
+
+        /* Подвал сайта */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+            
+            .search-box input {
+                width: 60%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">SuperPromo</div>
+        <div class="slogan">Лучшие промокоды и скидки каждый день!</div>
+    </header>
+
+    <!-- Навигация -->
+    <nav>
+        <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Все магазины</a></li>
+            <li><a href="#">Топ промокодов</a></li>
+            <li><a href="#">Новости</a></li>
+            <li><a href="#">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <!-- Поиск -->
+        <div class="search-box">
+            <h2>Найдите промокод для вашего магазина</h2>
+            <input type="text" placeholder="Введите название магазина...">
+            <button>Найти</button>
+        </div>
+
+        <!-- Сетка промокодов -->
+        <div class="promo-grid">
+            <!-- Промокод 1 -->
+            <div class="promo-card">
+                <div class="promo-header">
+                    <h3>OZON</h3>
+                </div>
+                <div class="promo-body">
+                    <p>Скидка 15% на все товары категории "Электроника"</p>
+                    <div class="promo-code">OZONELECTRO15</div>
+                    <button class="copy-btn" onclick="copyCode('OZONELECTRO15')">Скопировать код</button>
+                    <p><small>Действует до: 31.12.2023</small></p>
+                </div>
+            </div>
+
+            <!-- Промокод 2 -->
+            <div class="promo-card">
+                <div class="promo-header">
+                    <h3>Wildberries</h3>
+                </div>
+                <div class="promo-body">
+                    <p>Скидка 500 руб. на заказ от 2000 руб.</p>
+                    <div class="promo-code">WB500</div>
+                    <button class="copy-btn" onclick="copyCode('WB500')">Скопировать код</button>
+                    <p><small>Действует до: 25.12.2023</small></p>
+                </div>
+            </div>
+
+            <!-- Промокод 3 -->
+            <div class="promo-card">
+                <div class="promo-header">
+                    <h3>Яндекс.Маркет</h3>
+                </div>
+                <div class="promo-body">
+                    <p>Бесплатная доставка на первый заказ</p>
+                    <div class="promo-code">MARKETFREE</div>
+                    <button class="copy-btn" onclick="copyCode('MARKETFREE')">Скопировать код</button>
+                    <p><small>Действует до: 15.01.2024</small></p>
+                </div>
+            </div>
+
+            <!-- Промокод 4 -->
+            <div class="promo-card">
+                <div class="promo-header">
+                    <h3>Lamoda</h3>
+                </div>
+                <div class="promo-body">
+                    <p>Скидка 20% на осеннюю коллекцию</p>
+                    <div class="promo-code">LAMODAAUTUMN20</div>
+                    <button class="copy-btn" onclick="copyCode('LAMODAAUTUMN20')">Скопировать код</button>
+                    <p><small>Действует до: 10.11.2023</small></p>
+                </div>
+            </div>
+
+            <!-- Промокод 5 -->
+            <div class="promo-card">
+                <div class="promo-header">
+                    <h3>СберМегаМаркет</h3>
+                </div>
+                <div class="promo-body">
+                    <p>Скидка 25% на продукты питания</p>
+                    <div class="promo-code">SBERFOOD25</div>
+                    <button class="copy-btn" onclick="copyCode('SBERFOOD25')">Скопировать код</button>
+                    <p><small>Действует до: 05.12.2023</small></p>
+                </div>
+            </div>
+
+            <!-- Промокод 6 -->
+            <div class="promo-card">
+                <div class="promo-header">
+                    <h3>AliExpress</h3>
+                </div>
+                <div class="promo-body">
+                    <p>Скидка 7$ на любой заказ</p>
+                    <div class="promo-code">ALI7USD</div>
+                    <button class="copy-btn" onclick="copyCode('ALI7USD')">Скопировать код</button>
+                    <p><small>Действует до: 20.11.2023</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>© 2023 SuperPromo. Все права защищены.</p>
+        <p>Сайт предоставляет промокоды для удобства покупателей.</p>
+    </footer>
+
+    <script>
+        // Функция для копирования промокода
+        function copyCode(code) {
+            navigator.clipboard.writeText(code)
+                .then(() => {
+                    alert('Промокод скопирован: ' + code);
+                })
+                .catch(err => {
+                    console.error('Ошибка при копировании: ', err);
+                });
+        }
+
+        // Можно добавить больше функционала, например, поиск
+        document.querySelector('.search-box button').addEventListener('click', function() {
+            const searchTerm = document.querySelector('.search-box input').value;
+            alert('Поиск: ' + searchTerm);
+            // Здесь можно реализовать реальный поиск
+        });
+    </script>
+</body>
+</html>
